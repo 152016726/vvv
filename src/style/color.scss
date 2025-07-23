@@ -1,0 +1,19 @@
+$main-color: #00bf29;
+
+:export{
+  main-color: $main-color;
+}
+
+@mixin pagination-box {
+  display: flex;
+  align-items: center; // 垂直居中对齐
+  height: 64px;
+  border: 1px solid #eee;
+  border-top: 0;
+
+  .el-pagination {
+    margin-right: 24px;
+    margin-left: auto;
+  }
+}
+
